@@ -7,3 +7,5 @@ Developer preview: programmable liquidity capacity infrastructure. Target ecosys
 - [Security and limitations](security.md)
 - [Elysium integration checklist](elysium.md)
 - [Roadmap and readiness](roadmap.md)
+
+- [State recovery and retry protection](state-recovery.md)

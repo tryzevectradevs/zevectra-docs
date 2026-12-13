@@ -9,3 +9,5 @@ Developer preview: programmable liquidity capacity infrastructure. Target ecosys
 - [Roadmap and readiness](roadmap.md)
 
 - [State recovery and retry protection](state-recovery.md)
+
+- [On-chain reader and event reconciliation](onchain-reader.md)
